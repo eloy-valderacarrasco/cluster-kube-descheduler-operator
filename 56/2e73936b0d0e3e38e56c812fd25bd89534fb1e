@@ -1,0 +1,20 @@
+bindata/assets/kube-descheduler/softtainterclusterrole.yaml
+  h_b19c0ab0d49582 39-48
+pkg/operator/profiles/profiles.go
+  h_b19c0ab0d49582 140-145,690-701
+pkg/softtainter/softtainter.go
+  h_b19c0ab0d49582 16,18,20,92-99,461-462,478-485,493,513-558,1022
+pkg/softtainter/softtainter_test.go
+  h_b19c0ab0d49582 20,540-560,1094,1140-1169,1178-1180,1188
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "562e73936b0d0e3e38e56c812fd25bd89534fb1e",
+  "prompts": {},
+  "humans": {
+    "h_b19c0ab0d49582": {
+      "author": "DevStudio <srvcdevstudio@inditex.com>"
+    }
+  }
+}
