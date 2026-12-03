@@ -1,0 +1,18 @@
+pkg/operator/profiles/profiles.go
+  h_b19c0ab0d49582 135-143
+pkg/operator/profiles/profiles_test.go
+  h_b19c0ab0d49582 1318-1323
+pkg/operator/profiles/testdata/zz_fixture_TestKubeVirtCompactAndScale_When_combined_with_AffinityAndTaints__it_should_not_force_local_storage_eviction_on_other_profiles.yaml
+  h_b19c0ab0d49582 1-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d5e0b521f20e0cbd54a6ab75cb296e8acf3513c9",
+  "prompts": {},
+  "humans": {
+    "h_b19c0ab0d49582": {
+      "author": "DevStudio <srvcdevstudio@inditex.com>"
+    }
+  }
+}
