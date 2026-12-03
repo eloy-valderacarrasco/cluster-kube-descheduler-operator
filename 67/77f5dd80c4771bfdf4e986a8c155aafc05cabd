@@ -1,0 +1,14 @@
+pkg/softtainter/softtainter.go
+  h_b19c0ab0d49582 894-895
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6777f5dd80c4771bfdf4e986a8c155aafc05cabd",
+  "prompts": {},
+  "humans": {
+    "h_b19c0ab0d49582": {
+      "author": "DevStudio <srvcdevstudio@inditex.com>"
+    }
+  }
+}
