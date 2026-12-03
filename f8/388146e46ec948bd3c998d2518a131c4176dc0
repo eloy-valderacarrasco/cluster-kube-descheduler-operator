@@ -1,0 +1,16 @@
+pkg/operator/target_config_reconciler.go
+  h_b19c0ab0d49582 919,921-928
+pkg/operator/target_config_reconciler_test.go
+  h_b19c0ab0d49582 275-293
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f8388146e46ec948bd3c998d2518a131c4176dc0",
+  "prompts": {},
+  "humans": {
+    "h_b19c0ab0d49582": {
+      "author": "DevStudio <srvcdevstudio@inditex.com>"
+    }
+  }
+}
