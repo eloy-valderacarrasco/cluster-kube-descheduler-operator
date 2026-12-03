@@ -1,0 +1,14 @@
+README.md
+  h_b19c0ab0d49582 222-232,255-256,260-262
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "dc068420e8fe67da1e4b7ad946e9302316167222",
+  "prompts": {},
+  "humans": {
+    "h_b19c0ab0d49582": {
+      "author": "DevStudio <srvcdevstudio@inditex.com>"
+    }
+  }
+}
