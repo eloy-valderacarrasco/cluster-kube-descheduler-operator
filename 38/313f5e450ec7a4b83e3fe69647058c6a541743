@@ -1,0 +1,16 @@
+test/e2e/descheduler_verification.go
+  h_b19c0ab0d49582 626-627,629-631
+test/e2e/operator.go
+  h_b19c0ab0d49582 880-881,916-980
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "38313f5e450ec7a4b83e3fe69647058c6a541743",
+  "prompts": {},
+  "humans": {
+    "h_b19c0ab0d49582": {
+      "author": "DevStudio <srvcdevstudio@inditex.com>"
+    }
+  }
+}
